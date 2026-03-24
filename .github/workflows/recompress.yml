@@ -91,5 +91,4 @@ jobs:
           draft: false
           prerelease: false
           files: recompressed/*.7z
-        env:
-          GITHUB_TOKEN: ${{ vars.PAT_TOKEN }}
+          token: ${{ vars.PAT_TOKEN }}
